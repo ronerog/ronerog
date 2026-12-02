@@ -31,11 +31,12 @@ const ronero = {
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[telegram-ofertas](https://github.com/ronerog/telegram-ofertas)** | Real-time deal monitor for Telegram groups. Fuzzy product matching built for ads, price filters, instant alerts and a web dashboard. | Python · Telethon · aiohttp · SQLite |
+| **[pr-reviewer-aws](https://github.com/ronerog/pr-reviewer-aws)** | GitHub pull request reviewer: verifies the webhook signature, reads the diff, asks a model for defects and posts them as inline comments. Ships with the Terraform and the pipeline that put it on EKS. | TypeScript · Fastify · AWS EKS · Terraform · Kubernetes |
 | **[agent-runner](https://github.com/ronerog/agent-runner)** | Agentic execution engine that turns requirements into working software, running an analyst → architect → developer → QA loop per task. | Agents · LLM orchestration |
 | **[plataforma-servicos](https://github.com/ronerog/plataforma-servicos)** · **[frontend](https://github.com/ronerog/plataforma-servicos-frontend)** | REST API and UI connecting citizens to volunteer service providers, organized by domain (DDD). | Java 21 · Spring Boot · JWT · PostgreSQL · Next.js |
 | **[MeuTweaker](https://github.com/ronerog/MeuTweaker)** | Open source Windows optimizer. Electron UI over plain, readable PowerShell. No account, no telemetry, no server. | Electron · PowerShell |
 | **[furia-app](https://github.com/ronerog/furia-app)** · **[backend](https://github.com/ronerog/furia-backend)** | Fan platform for FURIA Esports: match tracking, live chat, points and rewards. | React 19 · TypeScript · Node.js · Socket.IO · MongoDB |
+| **[telegram-ofertas](https://github.com/ronerog/telegram-ofertas)** | Real-time deal monitor for Telegram groups. Fuzzy product matching built for ads, price filters, instant alerts and a web dashboard. | Python · Telethon · aiohttp · SQLite |
 
 ---
 
